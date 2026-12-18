@@ -42,7 +42,7 @@ docker run --rm -p 8000:8000 points-auction-api
 Запуск опубликованного образа из GitHub Container Registry:
 
 ```bash
-docker run --rm -p 8000:8000 ghcr.io/<ваш-username>/points-auction-api:latest
+docker run --rm -p 8000:8000 ghcr.io/mickey228ux/points-auction-api:latest
 ```
 
 ## Обновление OpenAPI-документации
@@ -56,4 +56,4 @@ python scripts/export_openapi.py
 1. Создайте публичный репозиторий `points-auction-api` и отправьте код в ветку `main`.
 2. В разделе **Settings -> Pages** выберите **Source: GitHub Actions**.
 3. После первого выполнения workflow `CD — Публикация Docker-образа и Swagger UI` откройте опубликованный пакет в разделе **Packages** -> **Package settings** -> **Change visibility** -> **Public**, чтобы образ скачивался без авторизации.
-4. На главной странице репозитория нажмите на значок шестерёнки рядом с **About** и укажите ссылку на GitHub Pages (`https://<ваш-username>.github.io/points-auction-api/`) в поле **Website**.
+4. На главной странице репозитория нажмите на значок шестерёнки рядом с **About** и укажите ссылку на GitHub Pages (`https://mickey228ux.github.io/points-auction-api/`) в поле **Website**.
